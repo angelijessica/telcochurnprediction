@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+streamlit
+shap
+plotly
+joblib
+rtdl_revisiting_models
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.0.2
